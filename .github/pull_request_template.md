@@ -1,3 +1,5 @@
+<!-- This repository takes pull requests from the Kettu team only. Your own workflow belongs in a repository of your own, published from Kettu's Marketplace: https://github.com/KettuAI/workflows/blob/HEAD/CONTRIBUTING.md -->
+
 ## Summary & How It Works
 
 <!-- Required for logic / behavior changes:
